@@ -37,7 +37,7 @@ for i, slug in enumerate(order):
         h, m = TIMES[kind]
         t = datetime.datetime(day.year, day.month, day.day, h, m) + datetime.timedelta(minutes=OFFS[i])
         return t.strftime("%Y-%m-%dT%H:%M:%S")
-    short = f"{BASE}/{slug}/{slug}-short-pb.mp4"; short_yt = f"{BASE}/{slug}/{slug}-short-yt.mp4"
+    short = f"{BASE}/{slug}/{slug}-short.mp4"; short_yt = short
     posts = [f"{BASE}/{slug}/{slug}-post-{k}.jpg" for k in range(1, 5)]
     yt = block(sec, "YouTube Short")
     desc = re.search(r"- Description:\n(.*?)\n- Tags:", yt, re.S).group(1)
