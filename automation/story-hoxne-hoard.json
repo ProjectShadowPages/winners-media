@@ -1,0 +1,86 @@
+{
+ "slug": "hoxne-hoard",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Hoxne Hoard",
+ "short": "Hoxne Hoard",
+ "city": "Hoxne, Suffolk",
+ "country": "UK",
+ "flag_file": "Flag_of_the_United_Kingdom.svg",
+ "cover": {
+  "file": "Hoxne Hoard 1.jpg",
+  "credit": "Photo (cropped, darkened): Mike Peel / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "HE LOOKED",
+  "FOR A HAMMER",
+  "AND FOUND",
+  "*ROMAN GOLD"
+ ],
+ "story": {
+  "head": "A favour for a friend",
+  "body": "In November 1992 a farmer in Suffolk lost a hammer in his field. His friend Eric Lawes, a retired gardener, came over with the metal detector he had been given as a retirement present."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Eric Lawes, a retired gardener"
+  ],
+  [
+   "WHERE",
+   "Hoxne, Suffolk, England"
+  ],
+  [
+   "WHEN",
+   "16 November 1992"
+  ],
+  [
+   "THE FIND",
+   "14,865 Roman coins and about 200 gold and silver objects"
+  ],
+  [
+   "TODAY",
+   "On display at the British Museum"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "14,865",
+   "head": "ROMAN COINS",
+   "body": "Gold, silver and bronze, buried around 1,600 years ago at the end of Roman Britain."
+  },
+  {
+   "big": "£1.75M",
+   "head": "A REWARD, SHARED",
+   "body": "Lawes called in the experts, so the hoard was lifted intact. He shared the reward with the farmer.",
+   "photo": {
+    "file": "Hoxne Treasure buried shortly after 407 AD (51232638737).jpg",
+    "credit": "Photo (cropped, darkened): TimeTravelRome / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "FOUND",
+   "head": "AND THE HAMMER?",
+   "body": "It turned up too, and went to the British Museum along with the treasure."
+  }
+ ],
+ "question": "What would you hope to find with a metal detector?",
+ "sources": [
+  "https://www.smithsonianmag.com/history/search-lost-hammer-led-largest-cache-roman-treasure-ever-found-britain-180967263/",
+  "https://www.worldhistory.org/article/932/the-roman-hoxne-hoard/",
+  "https://www.lindahall.org/about/news/scientist-of-the-day/eric-lawes/",
+  "https://archaeology.co.uk/articles/news/hoxne.htm"
+ ],
+ "notes": "Eric Lawes went public (press photos, interviews). Farmer not named on slides.",
+ "music": "own-05-upbeat.mp3"
+}

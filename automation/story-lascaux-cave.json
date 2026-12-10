@@ -1,0 +1,86 @@
+{
+ "slug": "lascaux-cave",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "Lascaux Cave",
+ "short": "Lascaux",
+ "city": "Montignac, Dordogne",
+ "country": "France",
+ "flag_file": "Flag_of_France.svg",
+ "cover": {
+  "file": "Lascaux, replica 03.JPG",
+  "credit": "Photo (replica, cropped, darkened): HTO / Wikimedia Commons, public domain"
+ },
+ "hook": [
+  "TEENAGERS",
+  "CLIMBED INTO",
+  "A HOLE AND FOUND",
+  "*ICE AGE ART"
+ ],
+ "story": {
+  "head": "A hole by a fallen tree",
+  "body": "In September 1940, 17-year-old Marcel Ravidat found a hole in the woods near Montignac in south-west France. Local legend spoke of a secret tunnel, so he came back with three friends."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Marcel Ravidat, Jacques Marsal, Georges Agnel and Simon Coencas"
+  ],
+  [
+   "WHERE",
+   "Montignac, Dordogne, France"
+  ],
+  [
+   "WHEN",
+   "12 September 1940"
+  ],
+  [
+   "THE FIND",
+   "Lascaux cave and its paintings"
+  ],
+  [
+   "AGE",
+   "About 17,000 years"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "DOWN",
+   "head": "INTO THE DARK",
+   "body": "Marcel was the first to slide down. By lamplight the boys saw horses, bulls and deer on the walls."
+  },
+  {
+   "big": "600",
+   "head": "PAINTINGS",
+   "body": "Lascaux has around 600 paintings and about 1,500 engravings. Today visitors see faithful replicas.",
+   "photo": {
+    "file": "Lascaux, horse.JPG",
+    "credit": "Photo (replica, cropped, darkened): HTO / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "ROBOT",
+   "head": "THE DOG IN THE STORY",
+   "body": "One version says Marcel's dog Robot found the hole first. Whether the dog was really there is still debated."
+  }
+ ],
+ "question": "What is the most amazing thing you ever found by chance?",
+ "sources": [
+  "https://archeologie.culture.gouv.fr/lascaux/en/discovery",
+  "https://www.historytoday.com/node/53687",
+  "https://www.euronews.com/2023/09/12/culture-re-view-a-dog-called-robot-discovers-one-of-the-most-impressive-examples-of-prehis",
+  "https://www.worldhistory.org/Lascaux_Cave"
+ ],
+ "notes": "Historical public figures. Replica photos only.",
+ "music": "own-08-hardrock.mp3"
+}

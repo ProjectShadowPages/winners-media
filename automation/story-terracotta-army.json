@@ -1,0 +1,85 @@
+{
+ "slug": "terracotta-army",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Terracotta Army",
+ "short": "Terracotta Army",
+ "city": "Near Xi'an, Shaanxi",
+ "country": "China",
+ "flag_file": "Flag_of_the_People's_Republic_of_China.svg",
+ "cover": {
+  "file": "Qin Terracotta Army, Pit 1 04.jpg",
+  "credit": "Photo (cropped, darkened): Gary Lee Todd / Wikimedia Commons, CC0"
+ },
+ "hook": [
+  "FARMERS DUG",
+  "A WELL AND",
+  "*FOUND AN ARMY"
+ ],
+ "story": {
+  "head": "Looking for water",
+  "body": "In the spring of 1974 the fields outside Xi'an were dry. Yang Zhifa and other farmers from his village were sent to dig a well. A few metres down, a shovel hit a clay head."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Yang Zhifa and fellow farmers"
+  ],
+  [
+   "WHERE",
+   "Near Xi'an, Shaanxi, China"
+  ],
+  [
+   "WHEN",
+   "March 1974"
+  ],
+  [
+   "THE FIND",
+   "The Terracotta Army"
+  ],
+  [
+   "TODAY",
+   "A UNESCO World Heritage Site"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1974",
+   "head": "THE WELL WAS NEVER FINISHED",
+   "body": "Instead of water, the farmers found pieces of clay figures and bronze arrowheads, and told the local authorities."
+  },
+  {
+   "big": "8,000",
+   "head": "FIGURES, EXPERTS ESTIMATE",
+   "body": "Life-size soldiers, with horses and chariots, made for the tomb of China's first emperor.",
+   "photo": {
+    "file": "Qin Terracotta Army, Pit 1 03.jpg",
+    "credit": "Photo (cropped, darkened): Gary Lee Todd / Wikimedia Commons, CC0"
+   }
+  },
+  {
+   "big": "2,200",
+   "head": "YEARS UNDERGROUND",
+   "body": "Emperor Qin Shi Huang died in 210 BC. His clay army waited underground until a dry spring in 1974."
+  }
+ ],
+ "question": "What is the best thing you ever found by accident?",
+ "sources": [
+  "https://www.history.com/news/5-things-you-may-not-know-about-the-terra-cotta-army",
+  "https://www.swissinfo.ch/eng/culture/the-man-who-dug-a-well-and-found-an-army/35232562",
+  "https://bbc.in/2GSU4Ci",
+  "https://www.travelchinaguide.com/attraction/shaanxi/xian/terra_cotta_army/face_3.htm"
+ ],
+ "notes": "Yang Zhifa went public (signed books at the museum, met Bill Clinton). No photos of people.",
+ "music": "own-02-bright.mp3"
+}

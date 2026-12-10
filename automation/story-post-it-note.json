@@ -1,0 +1,86 @@
+{
+ "slug": "post-it-note",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Post-it Note",
+ "short": "Post-it Note",
+ "city": "St Paul, Minnesota",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "cover": {
+  "file": "Sticky Note colors.jpg",
+  "credit": "Photo (cropped, darkened): Ramesh NG / Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "hook": [
+  "A GLUE THAT",
+  "*DIDN'T STICK",
+  "CHANGED",
+  "EVERY OFFICE"
+ ],
+ "story": {
+  "head": "The wrong kind of glue",
+  "body": "In 1968, 3M chemist Spencer Silver was trying to make a very strong adhesive. He made a weak one instead. It held paper, peeled off cleanly and could be used again."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Spencer Silver and Art Fry, 3M"
+  ],
+  [
+   "WHERE",
+   "St Paul, Minnesota, USA"
+  ],
+  [
+   "WHEN",
+   "1968 to 1980"
+  ],
+  [
+   "THE IDEA",
+   "A bookmark that stays in place"
+  ],
+  [
+   "LAUNCHED",
+   "Across the US in 1980"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1968",
+   "head": "A SOLUTION WITHOUT A PROBLEM",
+   "body": "For years nobody knew what to do with the glue. Silver kept showing it to colleagues anyway."
+  },
+  {
+   "big": "1974",
+   "head": "A BOOKMARK THAT FELL OUT",
+   "body": "Art Fry sang in a church choir. His paper bookmarks kept falling out of his hymn book, until he remembered Silver's glue.",
+   "photo": {
+    "file": "Post-it note - Flickr - Dean Hochman.jpg",
+    "credit": "Photo (cropped, darkened): Dean Hochman / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "YELLOW",
+   "head": "ALSO BY CHANCE",
+   "body": "The famous canary yellow came from scrap paper the lab happened to have."
+  }
+ ],
+ "question": "What is your luckiest mistake?",
+ "sources": [
+  "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note",
+  "https://lemelson.mit.edu/resources/art-fry-spencer-silver",
+  "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut",
+  "https://www.invent.org/blog/inventors/art-fry-post-it-notes"
+ ],
+ "notes": "Public figures (inventors). Post-it is a 3M trademark, used descriptively only.",
+ "music": "own-07-rock.mp3"
+}
