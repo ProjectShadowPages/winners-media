@@ -1,0 +1,186 @@
+{
+ "slug": "blueberry-the-cat",
+ "name": "Blueberry the cat",
+ "short": "Blueberry",
+ "city": "Meadow, South Dakota",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "cover": {
+  "map": {
+   "bbox": [
+    -104.0,
+    39.5,
+    -94.5,
+    47.0
+   ],
+   "points": [
+    {
+     "name": "Meadow",
+     "lat": 45.53,
+     "lon": -102.22,
+     "dx": 14,
+     "dy": 14
+    },
+    {
+     "name": "Omaha",
+     "lat": 41.26,
+     "lon": -95.94,
+     "dx": -160,
+     "dy": 24
+    }
+   ],
+   "route": [
+    0,
+    1
+   ]
+  },
+  "credit": "Map: own graphic; borders: GSHHG (via Basemap)"
+ },
+ "hook": [
+  "THIS CAT WAS",
+  "*SHIPPED",
+  "NEARLY 600 MILES",
+  "IN A PARCEL"
+ ],
+ "story": {
+  "head": "A stowaway in an Amazon return",
+  "body": "Rebekah Veal taped up an Amazon return at her home near Meadow, South Dakota, and took it to a UPS store. She had no idea that her cat Blueberry had slipped into the box."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Blueberry, a cat from South Dakota"
+  ],
+  [
+   "WHEN",
+   "Late November 2026"
+  ],
+  [
+   "FROM",
+   "Near Meadow, South Dakota, USA"
+  ],
+  [
+   "FOUND IN",
+   "Omaha, Nebraska, USA"
+  ],
+  [
+   "DISTANCE",
+   "Nearly 600 miles (almost 1,000 km)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "",
+   "head": "FROM MEADOW TO OMAHA",
+   "body": "The box went from a UPS store in Belle Fourche all the way to Omaha, Nebraska.",
+   "map": {
+    "bbox": [
+     -104.6,
+     40.6,
+     -95.2,
+     46.4
+    ],
+    "points": [
+     {
+      "name": "Meadow",
+      "lat": 45.53,
+      "lon": -102.22,
+      "dx": 14,
+      "dy": 12
+     },
+     {
+      "name": "Belle Fourche",
+      "lat": 44.67,
+      "lon": -103.85,
+      "dx": -100,
+      "dy": 26
+     },
+     {
+      "name": "Omaha",
+      "lat": 41.26,
+      "lon": -95.94,
+      "dx": -120,
+      "dy": -40
+     }
+    ],
+    "route": [
+     0,
+     1,
+     2
+    ],
+    "label": "nearly 600 miles"
+   }
+  },
+  {
+   "big": "24 HOURS",
+   "head": "THEN THE PHONE RANG",
+   "body": "About a day later, the manager of UPS's security department called her. Was she missing any four-legged critters?",
+   "photo": {
+    "file": "Omaha Skyline viewed from 13th and Howard, November 2025.jpg",
+    "credit": "Photo (cropped, darkened): Hurstbergn / Wikimedia Commons, CC BY 4.0"
+   }
+  },
+  {
+   "big": "",
+   "head": "A RIDE HOME FOR THANKSGIVING",
+   "body": "A rescue group helped, and an Omaha vet driving home to Hettinger, North Dakota, took Blueberry along. He came home unharmed.",
+   "map": {
+    "bbox": [
+     -104.6,
+     40.6,
+     -95.2,
+     46.4
+    ],
+    "points": [
+     {
+      "name": "Omaha",
+      "lat": 41.26,
+      "lon": -95.94,
+      "dx": -120,
+      "dy": -40
+     },
+     {
+      "name": "Hettinger",
+      "lat": 46.0,
+      "lon": -102.64,
+      "dx": 14,
+      "dy": 10
+     },
+     {
+      "name": "Meadow",
+      "lat": 45.53,
+      "lon": -102.22,
+      "dx": -150,
+      "dy": -12
+     }
+    ],
+    "route": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "question": "Do you check your boxes before you send them back?",
+ "music": "jonasblakewood-motivation-rock-626838.mp3",
+ "sources": [
+  "https://www.mysuncoast.com/2026/12/02/cat-shipped-600-miles-home-after-getting-sealed-amazon-return-box/",
+  "https://www.kens5.com/article/news/return-sender-please-cat-named-blueberry-travels-nearly-600-miles-amazon-return-box-stowaway-shipping-reunion-veterinarian-thanksgiving-feline/273-04b1aec0-ce5d-4ea4-9e0e-c5085ef45910",
+  "https://www.kens5.com/article/news/return-sender-please-cat-named-blueberry-travels-nearly-600-miles-amazon-return-box-stowaway-shipping-reunion-veterinarian-thanksgiving-feline/273-04b1aec0-ce5d-4ea4-9e0e-c5085ef45910",
+  "https://dailyvoice.com/article/familys-cat-found-in-amazon-return-box-by-ups-nearly-600-miles-from-home-video/",
+  "https://www.yahoo.com/lifestyle/pets-animals/articles/cat-shipped-over-600-miles-142125425.html"
+ ],
+ "notes": "Owner gave TV interviews (KFYR) herself, so her name may be used. No photo of the cat (not freely licensed) – maps instead. German media said 900–1000 km; US media nearly 600 miles. Belle Fourche UPS store: named by KENS 5 (TEGNA) and KFYR report."
+}

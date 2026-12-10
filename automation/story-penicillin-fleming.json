@@ -1,0 +1,82 @@
+{
+ "slug": "penicillin-fleming",
+ "name": "Alexander Fleming",
+ "short": "Penicillin",
+ "city": "London",
+ "country": "United Kingdom",
+ "flag_file": "Flag_of_the_United_Kingdom.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "cover": {
+  "file": "Penicillia on Petri dish.jpg",
+  "credit": "Photo: Convallaria majalis / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "A MESSY LAB",
+  "*SAVED",
+  "MILLIONS",
+  "OF LIVES"
+ ],
+ "story": {
+  "head": "Back from holiday to a surprise",
+  "body": "In September 1928 Alexander Fleming came back to his lab at St Mary's Hospital in London. On one dish of bacteria a mould had grown, and around it the bacteria had died."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Alexander Fleming, Scottish bacteriologist"
+  ],
+  [
+   "WHERE",
+   "St Mary's Hospital, London, UK"
+  ],
+  [
+   "WHEN",
+   "September 1928"
+  ],
+  [
+   "THE FIND",
+   "Penicillin, one of the first antibiotics"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "MOULD",
+   "head": "IT LANDED THERE BY CHANCE",
+   "body": "The mould was a Penicillium. It got onto the dish by chance, probably from a lab downstairs, and grew while Fleming was away."
+  },
+  {
+   "big": "1945",
+   "head": "A NOBEL PRIZE",
+   "body": "Fleming shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain, who turned penicillin into a usable medicine.",
+   "photo": {
+    "file": "Synthetic Production of Penicillin TR1468.jpg",
+    "credit": "Photo: Imperial War Museums (TR 1468) / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "LUCK",
+   "head": "“ONE SOMETIMES FINDS WHAT ONE IS NOT LOOKING FOR.”",
+   "body": "Alexander Fleming (attributed)"
+  }
+ ],
+ "question": "What is the luckiest accident you know?",
+ "music": "jonasblakewood-punk-rock-644620.mp3",
+ "sources": [
+  "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic",
+  "https://www.cbsnews.com/news/almanac-the-discovery-of-penicillin",
+  "https://en.wikipedia.org/wiki/Discovery_of_penicillin",
+  "https://www.nobelprize.org/prizes/medicine/1945/summary/"
+ ],
+ "notes": "Exact day disputed (3 or 28 September 1928) – only 'September 1928' used."
+}

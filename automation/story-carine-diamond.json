@@ -1,0 +1,86 @@
+{
+ "slug": "carine-diamond",
+ "name": "The Carine Diamond",
+ "short": "7.46 carats",
+ "city": "Murfreesboro, Arkansas",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "cover": {
+  "file": "Crater of Diamonds mine, Arkansas.jpg",
+  "credit": "Photo: Coeuriosité / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "A TOURIST",
+  "FOUND A",
+  "*DIAMOND",
+  "ON THE GROUND"
+ ],
+ "story": {
+  "head": "A detour that paid off",
+  "body": "Julien Navas from Paris came to the US to watch a rocket launch in Florida. On the way he heard about a park in Arkansas where visitors may keep the diamonds they find. In January 2024 he went there for the first time."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Julien Navas, a visitor from Paris"
+  ],
+  [
+   "WHERE",
+   "Crater of Diamonds State Park, Arkansas, USA"
+  ],
+  [
+   "WHEN",
+   "11 January 2024"
+  ],
+  [
+   "THE FIND",
+   "A brown diamond of 7.46 carats"
+  ],
+  [
+   "ITS NAME",
+   "The Carine Diamond, after his fiancée"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "BROWN",
+   "head": "AS BIG AS A GUMDROP",
+   "body": "The park says the deep brown stone is about the size of a gumdrop and round like a marble."
+  },
+  {
+   "big": "ON TOP",
+   "head": "IT WAS LYING ON THE SURFACE",
+   "body": "He dug all morning. By the afternoon he was only searching the surface, and there it was.",
+   "photo": {
+    "file": "Crater of Diamonds 005.jpg",
+    "credit": "Photo (cropped, darkened): Doug Wertman / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "75,000+",
+   "head": "DIAMONDS FOUND HERE",
+   "body": "More than 75,000 diamonds have been found here since a farmer discovered the first ones in 1906."
+  }
+ ],
+ "question": "What would you name a diamond you found?",
+ "music": "the_mountain-rock-rock-music-576586.mp3",
+ "sources": [
+  "https://www.arkansas.com/media/press-releases/visitor-from-france-finds-746-carat-diamond-at-crater-of-diamonds-state-park",
+  "https://www.smithsonianmag.com/smart-news/french-tourist-finds-746-carat-diamond-at-arkansas-state-park-180983651/",
+  "https://abc7.com/7-carat-diamond-found-crater-of-diamonds-state-park-murfreesboro-arkansas/14360179/",
+  "https://www.arkansasonline.com/news/2024/jan/20/french-visitor-finds-746-carat-diamond/"
+ ],
+ "notes": "Navas was named in the official park press release and quoted widely, so he went public. No photo of him used."
+}
