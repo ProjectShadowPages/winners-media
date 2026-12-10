@@ -7,10 +7,10 @@ Rules: only stories covered by major media or standard history sources; private 
 **YouTube Short**
 - Title: This cat was shipped nearly 600 miles in an Amazon return box #shorts
 - Description:
-  Blueberry slipped into an Amazon return box in South Dakota. About a day later, UPS workers in Omaha, Nebraska, found him, nearly 600 miles from home. A rescue group and a vet heading north for Thanksgiving got him home, unharmed.
+  Blueberry slipped into an Amazon return box in South Dakota. About a day later, UPS workers in Omaha, Nebraska, found him, nearly 600 miles from home. A rescue group and a vet heading north for Thanksgiving got him home safe.
   Do you check your boxes before you send them back?
   Maps: own graphics; borders: GSHHG (via Basemap). Photo (cropped, darkened): Hurstbergn / Wikimedia Commons, CC BY 4.0 – creativecommons.org/licenses/by/4.0
-  Sources: KFYR-TV, KENS 5, The Independent
+  Sources: KFYR-TV, KENS 5, WOWT
   #luckycat #goodnews #shorts
 - Tags: Blueberry cat, cat shipped in box, Amazon return cat, UPS cat Omaha, good news, lucky animals, lucky story of the day
 
@@ -35,7 +35,7 @@ Map: own graphic; photo (cropped, darkened): Hurstbergn / Wikimedia Commons, CC 
 **YouTube Short**
 - Title: Farmers dug a well and found an army: the Terracotta Army #shorts
 - Description:
-  In March 1974, during a drought, farmers near Xi'an in China dug a well. A few metres down, a shovel hit a clay head. It was the first sign of the Terracotta Army, made for the tomb of China's first emperor more than 2,200 years ago.
+  In March 1974, during a drought, farmers near Xi'an in China dug a well. A few metres down, they hit pieces of a clay figure. It was the first sign of the Terracotta Army, made for the tomb of China's first emperor more than 2,200 years ago.
   What is the best thing you ever found by accident?
   Photos (cropped, darkened): Gary Lee Todd / Wikimedia Commons, CC0
   Sources: History.com, BBC, Swissinfo
@@ -44,14 +44,14 @@ Map: own graphic; photo (cropped, darkened): Hurstbergn / Wikimedia Commons, CC 
 
 **Pinterest – image pin (post-1)**
 - Title: Farmers dug a well and found the Terracotta Army
-- Description: In 1974, farmers near Xi'an dug for water during a drought and hit a clay head instead. The story of one of the luckiest finds in archaeology. #history #archaeology #china · Photo (cropped, darkened): Gary Lee Todd / Wikimedia Commons, CC0
+- Description: In 1974, farmers near Xi'an dug for water during a drought and hit pieces of a clay figure instead. The story of one of the luckiest finds in archaeology. #history #archaeology #china · Photo (cropped, darkened): Gary Lee Todd / Wikimedia Commons, CC0
 
 **Pinterest – video pin (Short)**
 - Title: The well that was never finished: how the Terracotta Army was found
 - Description: 37 seconds on the 1974 drought, a well near Xi'an and the clay army of China's first emperor. #history #archaeology #luckystory · Photos: Gary Lee Todd / Wikimedia Commons, CC0
 
 **Bluesky – image post (post-1 to post-4)**
-In 1974, farmers near Xi'an dug a well during a drought. Instead of water, they hit a clay head: the first sign of the Terracotta Army, buried for more than 2,200 years. 🏺 #history
+In 1974, farmers near Xi'an dug a well during a drought. Instead of water, they hit pieces of a clay figure: the first sign of the Terracotta Army, buried for more than 2,200 years. 🏺 #history
 Photo: Gary Lee Todd / Wikimedia Commons, CC0
 
 **Bluesky – video post (Short)**
@@ -131,7 +131,7 @@ Photos: Coeuriosité, Doug Wertman / Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0
 
 **Pinterest – image pin (post-1)**
 - Title: He looked for a lost hammer and found the Hoxne Hoard
-- Description: A favour for a friend in Suffolk led to the richest Roman treasure ever found in Britain. #history #treasure #metaldetecting · Photo (cropped, darkened): Mike Peel / Wikimedia Commons, CC BY-SA 4.0
+- Description: A favour for a friend in Suffolk led to the largest hoard of late Roman gold and silver ever found in Britain. #history #treasure #metaldetecting · Photo (cropped, darkened): Mike Peel / Wikimedia Commons, CC BY-SA 4.0
 
 **Pinterest – video pin (Short)**
 - Title: A lost hammer, a metal detector and 14,865 Roman coins
@@ -154,6 +154,7 @@ Photos: Mike Peel, TimeTravelRome / Wikimedia Commons, CC BY-SA 4.0 / CC BY 2.0
   What is the luckiest accident you know?
   Photos (cropped, darkened): Convallaria majalis (CC BY-SA 4.0) / Wikimedia Commons – creativecommons.org/licenses/by-sa/4.0; penicillin production in the 1940s: Imperial War Museums (TR 1468), public domain
   Slides based on CC BY-SA photos are shared under CC BY-SA 4.0.
+  Sources: PBS NewsHour, NobelPrize.org
   #penicillin #history #shorts
 - Tags: penicillin, Alexander Fleming, discovery of penicillin, lucky accident, science history, antibiotics, lucky story of the day
 
