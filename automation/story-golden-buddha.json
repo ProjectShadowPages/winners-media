@@ -1,0 +1,87 @@
+{
+ "slug": "golden-buddha",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Golden Buddha",
+ "short": "Golden Buddha",
+ "city": "Bangkok",
+ "country": "Thailand",
+ "flag_file": "Flag_of_Thailand.svg",
+ "cover": {
+  "file": "Golden Buddha in Wat Traimit ovedc 19.jpg",
+  "credit": "Photo (cropped, darkened): Ovedc / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A large golden seated Buddha statue on a white pedestal inside an ornate temple hall"
+ },
+ "hook": [
+  "THEY DROPPED",
+  "A PLASTER BUDDHA.",
+  "INSIDE WAS",
+  "*5.5 TONNES OF GOLD"
+ ],
+ "story": {
+  "head": "A heavy move in Bangkok",
+  "body": "In 1955 a big plaster-covered Buddha statue at Wat Traimit temple in Bangkok had to be moved to a new building. During the move the ropes broke and the statue fell to the ground."
+ },
+ "profile": [
+  [
+   "WHAT",
+   "A plaster-covered Buddha statue"
+  ],
+  [
+   "WHERE",
+   "Wat Traimit, Bangkok, Thailand"
+  ],
+  [
+   "WHEN",
+   "May 1955"
+  ],
+  [
+   "THE FIND",
+   "Solid gold under the plaster"
+  ],
+  [
+   "WEIGHT",
+   "About 5.5 tonnes"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "CRACK",
+   "head": "GOLD UNDER THE PLASTER",
+   "body": "Some of the plaster chipped off in the fall, and underneath it shone gold. Accounts of the exact moment vary."
+  },
+  {
+   "big": "3 M",
+   "head": "TALL AND SOLID GOLD",
+   "body": "The statue is about 3 metres tall. Guinness World Records lists it as the largest solid gold sculpture.",
+   "photo": {
+    "file": "The Golden Buddha (8282534744).jpg",
+    "credit": "Photo (cropped, darkened): Ian Gratton / Wikimedia Commons, CC BY 2.0"
+   }
+  },
+  {
+   "big": "HIDDEN",
+   "head": "WHY THE DISGUISE?",
+   "body": "It was probably covered centuries ago to hide its value from thieves. Since 2010 it has had its own hall at the temple."
+  }
+ ],
+ "question": "What is the best thing you ever found hidden inside something?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Golden_Buddha_(statue)",
+  "https://www.atlasobscura.com/places/the-golden-buddha-of-wat-traimit-thailand",
+  "https://www.guinnessworldrecords.com/world-records/84155-largest-solid-gold-sculpture",
+  "https://www.frommers.com/destinations/bangkok/attractions/wat-traimit"
+ ],
+ "notes": "No identifiable persons in the photos. Date 25 May 1955 per Wikipedia; accounts of the fall vary (marked).",
+ "music": "own-04-lofi.mp3"
+}

@@ -1,0 +1,107 @@
+{
+ "slug": "ramon-statuette",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The striped stone of Ramon Crater",
+ "short": "Ramon Crater find",
+ "city": "Ramon Crater, Negev",
+ "country": "Israel",
+ "flag_file": "Flag_of_Israel.svg",
+ "cover": {
+  "file": "Mitzpe Ramon The crater (7680888036).jpg",
+  "credit": "Photo (cropped, darkened): Neil Ward / Wikimedia Commons, CC BY 2.0",
+  "alt": "A wide view over the bare, rocky desert floor of the Ramon Crater with layered cliffs and distant hills under a pale sky"
+ },
+ "hook": [
+  "AN 8-YEAR-OLD",
+  "PICKED UP",
+  "A STRIPED STONE:",
+  "*1,700 YEARS OLD"
+ ],
+ "story": {
+  "head": "A stone with stripes",
+  "body": "On a family weekend in the Ramon Crater in Israel's Negev desert, an 8-year-old boy was collecting interesting things to show his class. “Suddenly, I noticed an interesting stone with stripes,” he said."
+ },
+ "profile": [
+  [
+   "WHO",
+   "An 8-year-old boy from Rehovot"
+  ],
+  [
+   "WHERE",
+   "Ramon Crater, Negev, Israel"
+  ],
+  [
+   "ANNOUNCED",
+   "May 2026"
+  ],
+  [
+   "THE FIND",
+   "Part of a Roman-era statuette"
+  ],
+  [
+   "AGE",
+   "About 1,700 years (4th century AD)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "6 × 6 CM",
+   "head": "NOT A FOSSIL",
+   "body": "A family friend from the Israel Antiquities Authority first thought it was a fossil. Then he saw carved folds of cloth."
+  },
+  {
+   "big": "",
+   "head": "JUPITER OR ZEUS-DUSHARA?",
+   "body": "The figure wears a heavy cloak. Experts think it may show Jupiter or the Nabataean god Zeus-Dushara.",
+   "map": {
+    "bbox": [
+     33.6,
+     29.3,
+     36.2,
+     32.4
+    ],
+    "points": [
+     {
+      "name": "Tel Aviv",
+      "lat": 32.08,
+      "lon": 34.78,
+      "dx": -130,
+      "dy": 10
+     },
+     {
+      "name": "Ramon Crater",
+      "lat": 30.6,
+      "lon": 34.8,
+      "dx": 16,
+      "dy": -24
+     }
+    ],
+    "label": "Negev desert"
+   }
+  },
+  {
+   "big": "THANK YOU",
+   "head": "HANDED IN",
+   "body": "The family handed the piece to the authorities, and the boy got a certificate for good citizenship."
+  }
+ ],
+ "question": "What is the most interesting thing you ever picked up on a walk?",
+ "sources": [
+  "https://www.foxnews.com/travel/rare-1700-year-old-relic-accidentally-uncovered-childs-hunt-stuns-archaeologists",
+  "https://gbnews.com/science/archaeology-discovery-roman-artefact-ramon-crater",
+  "https://www.jpost.com/archaeology/article-895768"
+ ],
+ "notes": "Israel Antiquities Authority release 11 May 2026 (reported by Fox News, GB News). The child is a minor: not named on purpose, although the IAA named him. No photo of the object (not free) – landscape photos + map. Age: IAA/Fox say 4th century AD (~1,700 years); GB News text also says 'nearly 2,000' – we use ~1,700.",
+ "music": "own-01-warm.mp3"
+}

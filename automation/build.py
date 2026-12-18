@@ -29,6 +29,12 @@ def commons(fname, width=1600):
         if r.returncode == 0 and os.path.getsize(out) > 1000: return out
     raise SystemExit("download failed: " + fname)
 
+def fit_font(t, size, maxw, w="Medium"):
+    """Largest font <= size (min 16) whose text fits maxw."""
+    d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    while size > 16 and d.textlength(t, font=font(w, size)) > maxw: size -= 1
+    return font(w, size)
+
 def cover_crop(im, w, h):
     s = max(w / im.width, h / im.height)
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
@@ -150,7 +156,7 @@ class Club:
         y2 = H - (620 if short else 330)
         d.text(((W - d.textlength(t, font=fn)) / 2, y2), t, font=fn, fill=WHITE)
         colour_bar(d, (W - 360) // 2, y2 + int(fn.size * 1.25), 360, 30, self.c["colours"])
-        fc = font("Medium", 26); cr = self.c["cover"]["credit"]
+        cr = self.c["cover"]["credit"]; fc = fit_font(cr, 26, W - 60)
         d.text(((W - d.textlength(cr, font=fc)) / 2, H - (420 if short else 60)), cr, font=fc, fill=WHITE)
         return im
 
@@ -206,7 +212,7 @@ class Club:
             y = text_block(d, 60, y, fct["head"], fh, WHITE, W - 120, lh=1.1) + 40
             y = text_block(d, 60, y, fct["body"], fbody, WHITE, W - 120, lh=1.3)
         if fct.get("photo"):
-            fc = font("Medium", 24); t = fct["photo"]["credit"]
+            t = fct["photo"]["credit"]; fc = fit_font(t, 24, W - 60)
             d.text(((W - d.textlength(t, font=fc)) / 2, H - (420 if short else 60)), t, font=fc, fill=WHITE)
         return im
 

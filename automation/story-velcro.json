@@ -1,0 +1,87 @@
+{
+ "slug": "velcro",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "Velcro",
+ "short": "Velcro",
+ "city": "Jura mountains",
+ "country": "Switzerland",
+ "flag_file": "Flag_of_Switzerland.svg",
+ "cover": {
+  "file": "Grote klit of grote klis (Arctium lappa) 19-01-2026. (d.j.b.).jpg",
+  "credit": "Photo (cropped, darkened): Famberhorst / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "Dry brown burdock burrs covered in tiny hooked spines on a bare stem"
+ },
+ "hook": [
+  "BURRS STUCK",
+  "TO HIS DOG.",
+  "HE INVENTED",
+  "*VELCRO"
+ ],
+ "story": {
+  "head": "A walk with the dog",
+  "body": "In 1941 Swiss engineer George de Mestral came back from a trip in the Jura mountains with his dog. Burdock burrs were stuck to his trousers and all over the dog's fur."
+ },
+ "profile": [
+  [
+   "WHO",
+   "George de Mestral, Swiss engineer"
+  ],
+  [
+   "WHERE",
+   "Jura mountains, Switzerland"
+  ],
+  [
+   "WHEN",
+   "1941"
+  ],
+  [
+   "THE IDEA",
+   "A fastener copied from burrs"
+  ],
+  [
+   "PATENT",
+   "Filed in Switzerland in 1951"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "HOOKS",
+   "head": "UNDER THE MICROSCOPE",
+   "body": "He looked at a burr under a microscope and saw hundreds of tiny hooks that caught on loops in fabric and fur."
+  },
+  {
+   "big": "VEL+CRO",
+   "head": "A NAME FROM FRENCH",
+   "body": "Velcro comes from velours (velvet) and crochet (hook). Nylon made the hooks strong enough.",
+   "photo": {
+    "file": "Velcro photomicrograph.jpg",
+    "credit": "Photo (cropped, darkened): Trazyanderson / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "2,100+",
+   "head": "PATENT APPLICATIONS",
+   "body": "His idea grew into Velcro Companies, which has filed more than 2,100 patent applications."
+  }
+ ],
+ "question": "Which everyday thing would you copy from nature?",
+ "sources": [
+  "https://www.wipo.int/web/ip-advantage/w/stories/the-velcro-ip-story",
+  "https://lemelson.mit.edu/resources/george-de-mestral",
+  "https://www.history.com/articles/velcro-invention",
+  "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro"
+ ],
+ "notes": "Historical public figure. No logo/trademark graphics, only plant and generic hook-and-loop photos.",
+ "music": "own-05-upbeat.mp3"
+}

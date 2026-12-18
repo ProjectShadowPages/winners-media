@@ -1,0 +1,111 @@
+{
+ "slug": "carrot-ring",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The ring on the carrot",
+ "short": "Carrot ring",
+ "city": "Arrowwood, Alberta",
+ "country": "Canada",
+ "flag_file": "Flag_of_Canada.svg",
+ "cover": {
+  "file": "Carrots of many colors.jpg",
+  "credit": "Photo: Stephen Ausmus (USDA) / Wikimedia Commons, public domain",
+  "alt": "Colourful carrots in orange, yellow, white and purple arranged in a circle with their green tops pointing outwards"
+ },
+ "hook": [
+  "SHE LOST HER RING",
+  "IN THE 1970s.",
+  "IT CAME BACK",
+  "*ON A CARROT"
+ ],
+ "story": {
+  "head": "Gone for decades",
+  "body": "Janet Cockwill's engagement ring vanished at home near Arrowwood, Alberta, in the 1970s. Her husband Robert thought it had fallen off the sink and into the septic tank."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Janet and Robert Cockwill, farmers"
+  ],
+  [
+   "WHERE",
+   "Near Arrowwood, Alberta, Canada"
+  ],
+  [
+   "LOST",
+   "In the 1970s"
+  ],
+  [
+   "FOUND",
+   "September 2025"
+  ],
+  [
+   "FINDER",
+   "Their grandson"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "$425",
+   "head": "PAID WITH A GRAIN ADVANCE",
+   "body": "Robert bought the ring with part of a grain advance. The couple married in June 1970."
+  },
+  {
+   "big": "",
+   "head": "CARROTS FOR SUPPER",
+   "body": "In September 2025 their grandson picked carrots for supper. One had grown right through the lost ring.",
+   "map": {
+    "bbox": [
+     -115.6,
+     49.9,
+     -111.8,
+     51.7
+    ],
+    "points": [
+     {
+      "name": "Calgary",
+      "lat": 51.05,
+      "lon": -114.07,
+      "dx": -150,
+      "dy": 18
+     },
+     {
+      "name": "Arrowwood",
+      "lat": 50.74,
+      "lon": -113.15,
+      "dx": 14,
+      "dy": -30
+     }
+    ],
+    "route": [
+     0,
+     1
+    ],
+    "label": "east of Calgary"
+   }
+  },
+  {
+   "big": "MIRACLE",
+   "head": "BACK ON HER FINGER",
+   "body": "The ring was cleaned and resized. “It's a miracle,” Janet told Global News."
+  }
+ ],
+ "question": "Have you ever found something you lost years ago?",
+ "sources": [
+  "https://globalnews.ca/news/11556246/arrowwood-alberta-lost-ring-carrot/",
+  "https://ca.news.yahoo.com/missing-engagement-ring-turns-50-184540488.html",
+  "https://www.westernstandard.news/news/diamond-engagement-ring-lost-for-decades-turns-up-in-alberta-garden-on-a-carrot/69510"
+ ],
+ "notes": "Couple gave TV interviews (Global News) themselves, so names may be used. Grandson not named. No photo of persons or of the ring (not free) – generic carrot photo + map. Reported 2 Dec 2025.",
+ "music": "own-01-warm.mp3"
+}

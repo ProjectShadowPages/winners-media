@@ -1,0 +1,83 @@
+{
+ "slug": "sun-stone",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Aztec Sun Stone",
+ "short": "Sun Stone",
+ "city": "Mexico City",
+ "country": "Mexico",
+ "flag_file": "Flag_of_Mexico.svg",
+ "cover": {
+  "file": "Piedra del Sol - Sala Mexica del Museo Nacional de Antropología.jpg",
+  "credit": "Photo (cropped, darkened): Juan Carlos Fonseca Mata / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A close-up of the round carved Aztec Sun Stone with a face at its centre"
+ },
+ "hook": [
+  "WORKERS IN",
+  "MEXICO CITY",
+  "DUG UP A",
+  "*24-TONNE STONE"
+ ],
+ "story": {
+  "head": "Works on the main square",
+  "body": "On 17 December 1790, workers levelling and repaving the main square of Mexico City, today's Zócalo, struck a huge carved stone in the ground."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Workers on the main square"
+  ],
+  [
+   "WHERE",
+   "Zócalo, Mexico City, Mexico"
+  ],
+  [
+   "WHEN",
+   "17 December 1790"
+  ],
+  [
+   "THE FIND",
+   "The Aztec Sun Stone"
+  ],
+  [
+   "SIZE",
+   "About 3.6 m across, about 24 tonnes"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1791",
+   "head": "ON SHOW AT THE CATHEDRAL",
+   "body": "In 1791 the stone was set into the west tower of the cathedral on the square, where it stayed until 1885."
+  },
+  {
+   "big": "BASALT",
+   "head": "CARVED BY THE MEXICA",
+   "body": "Carved around 500 years ago, it shows the sun and signs of the Aztec calendar. Its exact purpose is still debated."
+  },
+  {
+   "big": "TODAY",
+   "head": "A NATIONAL ICON",
+   "body": "It is now the star of the National Museum of Anthropology in Mexico City."
+  }
+ ],
+ "question": "What would you like to find under your street?",
+ "sources": [
+  "https://www.getty.edu/research/exhibitions_events/exhibitions/obsidian_mirror/aztec_calendar_stone.html",
+  "https://www.worldhistory.org/trans/es/1-12125/piedra-del-sol/",
+  "https://artsandculture.google.com/story/decoding-the-sun-stone/CwUBgE-UXSRhLw",
+  "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+ ],
+ "notes": "Workers not named in sources. Purpose disputed (marked).",
+ "music": "own-06-piano.mp3"
+}

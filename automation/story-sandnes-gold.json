@@ -1,0 +1,114 @@
+{
+ "slug": "sandnes-gold",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The Sandnes gold",
+ "short": "Sandnes gold",
+ "city": "Sandnes, Rogaland",
+ "country": "Norway",
+ "flag_file": "Flag_of_Norway.svg",
+ "cover": {
+  "file": "Aerial view of Sandnes, Norway in 2015.jpg",
+  "credit": "Photo (cropped, darkened): Alexey Topolyanskiy / Wikimedia Commons, CC0",
+  "alt": "An aerial view of the town of Sandnes beside a fjord, with green hills and islands behind"
+ },
+ "hook": [
+  "A HIKER",
+  "LOOKED UNDER",
+  "A FALLEN TREE:",
+  "*1,500-YEAR-OLD GOLD"
+ ],
+ "story": {
+  "head": "Something glittered",
+  "body": "On a walk in the Austrått area of Sandnes, south-west Norway, a hiker poked at the ground under an uprooted tree. “Suddenly, I saw something that glittered,” he said."
+ },
+ "profile": [
+  [
+   "WHO",
+   "A hiker (not named)"
+  ],
+  [
+   "WHERE",
+   "Austrått, Sandnes, Norway"
+  ],
+  [
+   "ANNOUNCED",
+   "May 2026"
+  ],
+  [
+   "THE FIND",
+   "A gold fitting for a sword scabbard"
+  ],
+  [
+   "AGE",
+   "About 1,500 years (6th century)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "6 CM",
+   "head": "OF FINE GOLD WORK",
+   "body": "The fitting is about 6 cm wide, with filigree made by highly skilled goldsmiths."
+  },
+  {
+   "big": "",
+   "head": "A LEADER'S SWORD",
+   "body": "Experts at the Museum of Archaeology in Stavanger think it belonged to a leader in the area.",
+   "map": {
+    "bbox": [
+     3.8,
+     57.7,
+     11.6,
+     61.3
+    ],
+    "points": [
+     {
+      "name": "Sandnes",
+      "lat": 58.85,
+      "lon": 5.74,
+      "dx": 16,
+      "dy": -24
+     },
+     {
+      "name": "Bergen",
+      "lat": 60.39,
+      "lon": 5.32,
+      "dx": 16,
+      "dy": 10
+     },
+     {
+      "name": "Oslo",
+      "lat": 59.91,
+      "lon": 10.75,
+      "dx": -90,
+      "dy": 20
+     }
+    ]
+   }
+  },
+  {
+   "big": "LUCKY",
+   "head": "MINIMAL CHANCES",
+   "body": "“The chances of finding something like this are minimal,” said archaeologist Håkon Reiersen."
+  }
+ ],
+ "question": "Do you look under fallen trees on your walks?",
+ "sources": [
+  "https://www.sciencenorway.no/archaeology-culture/a-hiker-discovered-a-1500-year-old-gold-treasure-in-norway/2659795",
+  "https://www.livescience.com/archaeology/gold-sword-scabbard-discovered-under-toppled-tree-in-norway-was-likely-sacrificed-by-an-elite-warrior-1-500-years-ago",
+  "https://www.smithsonianmag.com/smart-news/a-hiker-in-norway-found-an-elite-warriors-golden-sword-ornament-it-was-likely-a-sacrifice-to-the-gods-made-during-a-time-of-turmoil-180988707/",
+  "https://www.gbnews.com/science/archaeology-breakthrough-hiker-norse-sword-norway-vikings"
+ ],
+ "notes": "Hiker not named. No museum photos (not free) – town photo + map. Announced 7 May 2026.",
+ "music": "own-07-rock.mp3"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "x-rays",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "name": "The discovery of X-rays",
+ "short": "X-rays",
+ "city": "Würzburg",
+ "country": "Germany",
+ "flag_file": "Flag_of_Germany.svg",
+ "cover": {
+  "file": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+  "credit": "X-ray (cropped, darkened): Wilhelm Röntgen, 1895 / Wikimedia Commons, public domain",
+  "alt": "An early brownish X-ray image of a hand showing the finger bones and a dark ring on one finger"
+ },
+ "hook": [
+  "A SCREEN GLOWED",
+  "IN A DARK LAB.",
+  "HE HAD FOUND",
+  "*X-RAYS"
+ ],
+ "story": {
+  "head": "A glow that made no sense",
+  "body": "On 8 November 1895, physicist Wilhelm Röntgen was testing a glass tube wrapped in black cardboard in his lab in Würzburg. Nearby, a coated screen began to glow."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Wilhelm Conrad Röntgen, physicist"
+  ],
+  [
+   "WHERE",
+   "University of Würzburg, Germany"
+  ],
+  [
+   "WHEN",
+   "8 November 1895"
+  ],
+  [
+   "THE FIND",
+   "X-rays, a new kind of ray"
+  ],
+  [
+   "PRIZE",
+   "First Nobel Prize in Physics, 1901"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "X",
+   "head": "FOR UNKNOWN",
+   "body": "The rays passed through cardboard. He called them X-rays because nobody knew what they were."
+  },
+  {
+   "big": "1895",
+   "head": "HIS WIFE'S HAND",
+   "body": "In December 1895 he made an X-ray of his wife Anna Bertha's hand. Her ring shows up clearly."
+  },
+  {
+   "big": "NO PATENT",
+   "head": "A GIFT TO THE WORLD",
+   "body": "Röntgen never patented X-rays. He said his discoveries belonged to the world at large.",
+   "photo": {
+    "file": "Wilhelm Conrad Röntgen (1888-1900), 88374 p.jpg",
+    "credit": "Photo (cropped, darkened): Erwin Hanfstaengl / Wikimedia Commons, public domain"
+   }
+  }
+ ],
+ "question": "Which lucky accident in science amazes you most?",
+ "sources": [
+  "https://www.aps.org/apsnews/2001/11/1895-roentgens-discovery-xrays",
+  "https://www.nobelprize.org/nobel_prizes/physics/laureates/1901/speedread.html",
+  "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/roentgens-x-rays",
+  "https://www.uni-wuerzburg.de/fileadmin/uniwue/Presse/pdf-Dateien/Roentgen-Ausstellungskatalog_en.pdf"
+ ],
+ "notes": "Historical public figures. Hand X-ray dated 22 Dec 1895 (Commons file name).",
+ "music": "own-08-hardrock.mp3"
+}
