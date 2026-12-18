@@ -142,7 +142,7 @@ On a family weekend in Israel's Ramon Crater, an 8-year-old picked up a stone wi
 Photo: Neil Ward / Wikimedia Commons, CC BY 2.0
 
 **Bluesky – video post (Short)**
-He thought it was just an interesting stone. Experts first thought it was a fossil. It was a 1,700-year-old statuette. 🏺 #archaeology
+He thought it was just an interesting stone. An antiquities expert first thought it was a fossil. It was a 1,700-year-old statuette. 🏺 #archaeology
 Map: own graphic; photo: Neil Ward / Wikimedia Commons, CC BY 2.0
 
 ## 6. The Sandnes gold (Norway, 2026)

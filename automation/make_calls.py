@@ -75,7 +75,12 @@ PIN = {(c["slug"], c["kind"]): c["info"]["pinterestData"]["pinTitle"] for c in c
 def _photo(d):
     a = (d.get("cover") or {}).get("alt") or FALLBACK.get(d["slug"])
     if not a: raise SystemExit(f'cover.alt missing in {PREFIX}{d["slug"]}.json: add one sentence describing the photo')
-    return a.rstrip(".")
+    a = a.rstrip(".")
+    w = a.split(" ", 1)[0]
+    proper = " ".join(str(d.get(k, "")) for k in ("name", "short", "city", "country"))
+    if w in ("A", "An", "The") or (w[:1].isupper() and w[1:].islower() and w not in proper):
+        a = a[0].lower() + a[1:]  # "A large ..." -> "Photo of a large ..."
+    return a
 def alts(slug):
     d = _item(slug)
     return [f"Cover slide: {PIN[(slug, 'pi')]}. Photo of {_photo(d)}.{EXTRA}",
