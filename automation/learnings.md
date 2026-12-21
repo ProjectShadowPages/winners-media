@@ -15,3 +15,7 @@ Short dated sections, newest last. Hints from analytics; the rules in RUN-week.m
 - Pinterest: 8 pins, still 0 impressions. No pattern yet.
 - Bluesky: carousels get the interactions (Blueberry 2 likes + 1 repost, Terracotta 2 likes + 1 reply); Post-it (16.12.) 0 so far. Keep number + concrete object in the first sentence.
 - Week 21.–27.12. action: 2 clearly recent finds (Ramon Crater May 2026, Sandnes May 2026) + carrot ring (2025); swapped a third gold story (Welcome Stranger) for the Ramon Crater child find to vary topics.
+
+## Lernschleife 2026-12-21
+- Change (topic weighting): lean towards ordinary people finding something valuable by chance; name the object in the hook. Keep the mix rules.
+- Reason: diamond 190 views / 8 s average (longest of all four pages), Roman treasure 83; Post-it 62, penicillin 54, cat 28, Terracotta Army 19. Only 7 Shorts, hint only.
