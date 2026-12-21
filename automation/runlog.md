@@ -7,3 +7,5 @@
 
 Order: 14 Blueberry the cat · 15 Terracotta Army · 16 Post-it Note · 17 Carine Diamond · 18 Hoxne Hoard · 19 Penicillin · 20 Lascaux.
 Music: -pb own tracks (warm, bright, rock, lofi, upbeat, piano, hardrock); -yt Audio Library (Last Cappuccino in Rio, Locally Sourced, Sugar Zone, Landing, Good Times, All My Shuffling, Icelandic Arpeggios). -yt files were pushed temporarily for the Metricool import and removed again.
+
+- 2026-12-21 | Write test from a scheduled task (Lars 21.12.2026): push OK, nothing posted or scheduled
