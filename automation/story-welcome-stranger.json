@@ -1,0 +1,112 @@
+{
+ "slug": "welcome-stranger",
+ "name": "The Welcome Stranger",
+ "short": "Welcome Stranger",
+ "city": "Moliagul, Victoria",
+ "country": "Australia",
+ "flag_file": "Flag_of_Australia.svg",
+ "cover": {
+  "file": "Welcome Stranger monument.JPG",
+  "credit": "Photo (cropped, darkened): Peterdownunder / Wikimedia Commons, CC BY-SA 3.0",
+  "alt": "A stone obelisk inside a fence of stone posts and iron railings in dry bushland with tall gum trees"
+ },
+ "hook": [
+  "3 CM UNDER",
+  "THE GROUND,",
+  "BY A TREE:",
+  "*72 KG OF GOLD"
+ ],
+ "story": {
+  "head": "Just under the surface",
+  "body": "On 5 February 1869, Cornish miners John Deason and Richard Oates were digging near Moliagul in Victoria. Only about 3 cm down, near the base of a tree, they struck a giant nugget."
+ },
+ "profile": [
+  [
+   "WHO",
+   "John Deason and Richard Oates, miners"
+  ],
+  [
+   "WHERE",
+   "Moliagul, near Dunolly, Victoria"
+  ],
+  [
+   "WHEN",
+   "5 February 1869"
+  ],
+  [
+   "THE FIND",
+   "The Welcome Stranger nugget"
+  ],
+  [
+   "GOLD",
+   "About 72 kg of pure gold"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "72 KG",
+   "head": "THE BIGGEST EVER",
+   "body": "It is still the largest alluvial gold nugget ever found. In total it weighed about 109 kg.",
+   "photo": {
+    "file": "Welcome Stranger.jpg",
+    "credit": "Engraving: Illustrated Australian News, 1869 / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "ANVIL",
+   "head": "TOO BIG FOR THE SCALES",
+   "body": "No scales could weigh it, so a blacksmith in Dunolly broke it into three pieces on an anvil."
+  },
+  {
+   "big": "",
+   "head": "IN VICTORIA'S GOLDFIELDS",
+   "body": "The finders were paid about £9,381. A monument now stands near the spot.",
+   "map": {
+    "bbox": [
+     141.0,
+     -39.0,
+     147.0,
+     -35.5
+    ],
+    "points": [
+     {
+      "name": "Moliagul",
+      "lat": -36.76,
+      "lon": 143.66,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "near Dunolly, Victoria"
+   }
+  }
+ ],
+ "question": "What would you do with 72 kg of gold?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Welcome_Stranger",
+  "https://collections.museumsvictoria.com.au/articles/3019",
+  "https://australiangeographic.com.au/?p=18724",
+  "https://www.atlasobscura.com/places/the-welcome-stranger-monument"
+ ],
+ "notes": "Was free from week 2 (never published). Finders named: historical persons.",
+ "music": "own-08-hardrock.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

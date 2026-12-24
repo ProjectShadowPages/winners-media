@@ -19,3 +19,10 @@ Short dated sections, newest last. Hints from analytics; the rules in RUN-week.m
 ## Lernschleife 2026-12-21
 - Change (topic weighting): lean towards ordinary people finding something valuable by chance; name the object in the hook. Keep the mix rules.
 - Reason: diamond 190 views / 8 s average (longest of all four pages), Roman treasure 83; Post-it 62, penicillin 54, cat 28, Terracotta Army 19. Only 7 Shorts, hint only.
+
+## 2026-12-24 (data 26.11.–24.12.2026, Shorts 14.–21.12.)
+- YouTube top 3: diamond (Crater of Diamonds) 192 views / 8 s, Hoxne Hoard 84 / 5 s, Golden Buddha 73 / 5 s. Bottom 3: Terracotta Army 19 / 3 s, Lascaux 19 / 8 s, Blueberry the cat 29 / 5 s. 0 shares everywhere. Hint only (8 Shorts).
+- Pattern: valuable object found by an ordinary person (diamond, coins, gold) + exact number in the title wins; "famous place" history (Terracotta, Lascaux) loses even with a good hook.
+- Pinterest: 20 pins, still 0 impressions. No pattern; keep going unchanged.
+- Bluesky: carousels get all the likes (Blueberry, Terracotta 2 each); videos mostly 0. Keep story-first carousel text with a number.
+- Week 28.12.–03.01. action: more "ordinary person + valuable object + number" (diamond, gold seal, nugget), fewer famous sites; one invention for variety.

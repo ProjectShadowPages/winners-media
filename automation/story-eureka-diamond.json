@@ -1,0 +1,100 @@
+{
+ "slug": "eureka-diamond",
+ "name": "The Eureka diamond",
+ "short": "Eureka diamond",
+ "city": "Hopetown, Northern Cape",
+ "country": "South Africa",
+ "flag_file": "Flag_of_South_Africa.svg",
+ "cover": {
+  "map": {
+   "bbox": [
+    19.5,
+    -41.5,
+    28.5,
+    -26.0
+   ],
+   "points": [
+    {
+     "name": "Hopetown",
+     "lat": -29.62,
+     "lon": 24.08,
+     "dx": 18,
+     "dy": 10,
+     "fs": 30
+    }
+   ],
+   "label": ""
+  },
+  "credit": "Map: own graphic; borders: GSHHG (via Basemap)",
+  "alt": "A dark map of South Africa with a yellow marker at Hopetown"
+ },
+ "hook": [
+  "A BOY PICKED UP",
+  "A SHINY PEBBLE.",
+  "IT WAS A",
+  "*21-CARAT DIAMOND"
+ ],
+ "story": {
+  "head": "A pebble by the river",
+  "body": "In South Africa in the 1860s, 15-year-old Erasmus Jacobs picked up a shiny stone near the Orange River, close to Hopetown. Nobody guessed what it was."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Erasmus Jacobs, a farmer's son, aged 15"
+  ],
+  [
+   "WHERE",
+   "Near Hopetown, Orange River, South Africa"
+  ],
+  [
+   "WHEN",
+   "1866 or 1867 (sources differ)"
+  ],
+  [
+   "THE FIND",
+   "The Eureka diamond, 21.25 carats"
+  ],
+  [
+   "TODAY",
+   "On show in Kimberley"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "21.25",
+   "head": "CARATS, UNCUT",
+   "body": "A doctor in Grahamstown (now Makhanda), William Guybon Atherstone, confirmed it was a diamond. It was later cut to 10.73 carats."
+  },
+  {
+   "big": "EUREKA",
+   "head": "“I HAVE FOUND IT”",
+   "body": "The stone was named Eureka, Greek for “I have found it”. It is known as the first confirmed diamond found in South Africa."
+  },
+  {
+   "big": "1871",
+   "head": "THE DIAMOND RUSH",
+   "body": "More finds followed, and from 1871 the diamond town of Kimberley grew up nearby."
+  }
+ ],
+ "question": "Would you have kept a shiny pebble?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eureka_Diamond",
+  "https://4cs.gia.edu/en-us/blog/south-african-diamonds/",
+  "https://www.gia.edu/gia-news-research/historical-reading-diamond-fields-south-africa-1868-1893"
+ ],
+ "notes": "Year disputed (1866 vs 1867) – shown as such. Finder was a minor in the 1860s (historical person, standard sources). Cover: own map (Big Hole photo download blocked by Wikimedia, 429).",
+ "music": "own-04-lofi.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

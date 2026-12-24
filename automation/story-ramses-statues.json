@@ -1,0 +1,140 @@
+{
+ "slug": "ramses-statues",
+ "name": "The farmer and the pharaoh",
+ "short": "Ramses II statues",
+ "city": "Behbeit el-Hagar, Gharbia",
+ "country": "Egypt",
+ "flag_file": "Flag_of_Egypt.svg",
+ "cover": {
+  "map": {
+   "bbox": [
+    24.5,
+    21.5,
+    36.0,
+    32.0
+   ],
+   "points": [
+    {
+     "name": "Behbeit el-Hagar",
+     "lat": 31.03,
+     "lon": 31.29,
+     "dx": -330,
+     "dy": -45,
+     "fs": 26
+    },
+    {
+     "name": "Cairo",
+     "lat": 30.04,
+     "lon": 31.24,
+     "dx": 18,
+     "dy": 10,
+     "fs": 30
+    }
+   ],
+   "label": ""
+  },
+  "credit": "Map: own graphic; borders: GSHHG (via Basemap)",
+  "alt": "A dark map of Egypt with yellow markers at Behbeit el-Hagar in the Nile Delta and at Cairo"
+ },
+ "hook": [
+  "A FARMER FOUND",
+  "A CARVED STONE.",
+  "IT LED TO",
+  "*RAMSES II"
+ ],
+ "story": {
+  "head": "A stone by his home",
+  "body": "Khaled Khalil grows cucumbers in Behbeit el-Hagar, in Egypt's Nile Delta. On land in front of his home he came across a stone with ancient carvings and reported it."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Khaled Khalil, a cucumber farmer"
+  ],
+  [
+   "WHERE",
+   "Behbeit el-Hagar, Gharbia, Egypt"
+  ],
+  [
+   "ANNOUNCED",
+   "October 2026"
+  ],
+  [
+   "THE FIND",
+   "Parts of two colossal statues"
+  ],
+  [
+   "THE KING",
+   "Ramses II (about 1279–1213 BC)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1.6 M",
+   "head": "JUST THE HEAD",
+   "body": "The head wears the double crown. The whole statue may once have stood about 8.5 m tall."
+  },
+  {
+   "big": "",
+   "head": "IN THE NILE DELTA",
+   "body": "A rescue dig also found a second statue and a pink granite block with the king's titles.",
+   "map": {
+    "bbox": [
+     29.6,
+     29.7,
+     32.6,
+     31.6
+    ],
+    "points": [
+     {
+      "name": "Behbeit el-Hagar",
+      "lat": 31.03,
+      "lon": 31.29,
+      "dx": -120,
+      "dy": 24
+     },
+     {
+      "name": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Alexandria",
+      "lat": 31.2,
+      "lon": 29.92,
+      "dx": 14,
+      "dy": -34
+     }
+    ]
+   }
+  },
+  {
+   "big": "THANKS",
+   "head": "A VISIT FROM THE MINISTER",
+   "body": "Tourism and Antiquities Minister Sherif Fathy praised the farmer for reporting the stone so quickly."
+  }
+ ],
+ "question": "What would you do if you found a carved stone?",
+ "sources": [
+  "https://english.ahram.org.eg/News/578928.aspx",
+  "https://euronews.com/2026/10/20/egyptian-cucumber-farmer-helps-archaeologists-find-giant-ramses-ii-statue-fragments",
+  "https://gizmodo.com/an-egyptian-villager-stumbled-upon-an-inscribed-stone-it-led-to-a-colossal-head-of-ramses-ii-2000826264",
+  "https://www.labrujulaverde.com/en/2026/10/a-villager-found-a-carved-block-near-his-house-it-led-to-two-colossal-statues-of-ramesses-ii-near-a-temple-built-nearly-900-years-later/"
+ ],
+ "notes": "Announced 13 Oct 2026 (Ministry of Tourism and Antiquities). Farmer spoke to Youm7 himself, so he may be named. No free photo of the statues – own maps only (site photo download blocked by Wikimedia, 429). A CC0 'own work' upload of the find (LucGoodie, 7.11.2026) was NOT used: likely ministry photo.",
+ "music": "own-01-warm.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

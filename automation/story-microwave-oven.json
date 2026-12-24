@@ -1,0 +1,83 @@
+{
+ "slug": "microwave-oven",
+ "name": "The melted sweet bar",
+ "short": "Microwave oven",
+ "city": "Massachusetts",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "cover": {
+  "file": "NS Savannah microwave oven MD8.jpg",
+  "credit": "Photo (cropped, darkened): Acroterion / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A tall stainless-steel Raytheon Radarange microwave oven in a ship's galley"
+ },
+ "hook": [
+  "HIS SNACK MELTED",
+  "IN HIS POCKET.",
+  "HELLO,",
+  "*MICROWAVE OVEN"
+ ],
+ "story": {
+  "head": "A sticky pocket",
+  "body": "In 1945 Raytheon engineer Percy Spencer was working near a magnetron, the tube that made microwaves for radar. He noticed that a sweet bar in his pocket had melted."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Percy Spencer, engineer at Raytheon"
+  ],
+  [
+   "WHERE",
+   "Massachusetts, USA"
+  ],
+  [
+   "WHEN",
+   "1945"
+  ],
+  [
+   "THE FIND",
+   "Microwaves can cook food"
+  ],
+  [
+   "SCHOOL",
+   "Left early and taught himself"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "POP!",
+   "head": "POPCORN NEXT",
+   "body": "He held popcorn kernels near the magnetron, and they popped. An egg test ended with the egg bursting."
+  },
+  {
+   "big": "1945",
+   "head": "A NEW PATENT",
+   "body": "Raytheon filed a patent for cooking food with microwaves on 8 October 1945."
+  },
+  {
+   "big": "340 KG",
+   "head": "THE FIRST RADARANGE",
+   "body": "The first microwave ovens were nearly 1.8 m tall, weighed about 340 kg and cost around $5,000."
+  }
+ ],
+ "question": "What was the first thing you ever heated in a microwave?",
+ "sources": [
+  "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave",
+  "https://www.history.com/news/microwave-oven-invention",
+  "https://lemelson.mit.edu/resources/percy-spencer",
+  "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+ ],
+ "notes": "Type of sweet bar varies by source (chocolate / candy / peanut cluster) – kept neutral as 'sweet bar'. Cover: Raytheon Radarange on the NS Savannah (1960s ship), not Spencer's first oven.",
+ "music": "own-05-upbeat.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

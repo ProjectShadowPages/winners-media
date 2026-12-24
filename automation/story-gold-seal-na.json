@@ -1,0 +1,82 @@
+{
+ "slug": "gold-seal-na",
+ "name": "The King of Na gold seal",
+ "short": "Gold seal",
+ "city": "Shikanoshima, Fukuoka",
+ "country": "Japan",
+ "flag_file": "Flag_of_Japan.svg",
+ "cover": {
+  "file": "Shikanoshima Island 2024 Sep 24 various 15 33 00 568000.jpeg",
+  "credit": "Photo (cropped, darkened): Nesnad / Wikimedia Commons, CC BY 4.0",
+  "alt": "A stone block carved with the gold seal's characters, with the sea and islands behind under a blue sky"
+ },
+ "hook": [
+  "A FARMER FIXED",
+  "A DITCH. UNDER",
+  "A STONE LAY",
+  "*A GOLD SEAL"
+ ],
+ "story": {
+  "head": "Under a heavy stone",
+  "body": "In February 1784, farm work on Shikanoshima island in Fukuoka turned up a small gold seal. By most accounts, a farmer called Jinbei found it while repairing an irrigation ditch."
+ },
+ "profile": [
+  [
+   "WHO",
+   "A farmer, usually named as Jinbei"
+  ],
+  [
+   "WHERE",
+   "Shikanoshima, Fukuoka, Japan"
+  ],
+  [
+   "WHEN",
+   "February 1784"
+  ],
+  [
+   "THE FIND",
+   "A gold seal, about 2.3 cm square"
+  ],
+  [
+   "WEIGHT",
+   "About 108 g"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "AD 57",
+   "head": "A GIFT FROM AN EMPEROR",
+   "body": "China's Book of the Later Han says Emperor Guangwu gave a seal to an envoy from Na in AD 57. This is thought to be it."
+  },
+  {
+   "big": "5",
+   "head": "CHARACTERS",
+   "body": "Its five characters are usually read as “King of Na of Wa, vassal of Han”."
+  },
+  {
+   "big": "1954",
+   "head": "A NATIONAL TREASURE",
+   "body": "Since 1954 it has been a National Treasure of Japan. Today it is on show at Fukuoka City Museum."
+  }
+ ],
+ "question": "Would you look under a heavy stone?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/King_of_Na_gold_seal",
+  "https://www.city.fukuoka.lg.jp/english/hakataculture/bunka100201.html",
+  "https://www.qsr.mlit.go.jp/suishin/story2019/english/01_6.html"
+ ],
+ "notes": "Finder's name disputed (Fukuoka City) – 'usually named as'. Authenticity once doubted, now widely accepted – not raised. Seal photo NOT used (PD-Art status of a 3D object doubtful, fact check 24.12.).",
+ "music": "own-06-piano.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "tudor-pomander",
+ "name": "The Tudor gold pomander",
+ "short": "Gold pomander",
+ "city": "Hampshire",
+ "country": "England",
+ "flag_file": "Flag_of_England.svg",
+ "cover": {
+  "file": "Pomander (Germany), 16th century (CH 18457521).jpg",
+  "credit": "Photo: a similar pomander, Cooper Hewitt / Wikimedia Commons, public domain",
+  "alt": "A round engraved silver pomander with a ring at one side, on a plain background"
+ },
+ "hook": [
+  "3 FRIENDS WITH",
+  "METAL DETECTORS",
+  "DUG UP",
+  "*TUDOR GOLD"
+ ],
+ "story": {
+  "head": "A heavy lump of mud",
+  "body": "In a flinty field in Hampshire, Nick Newman dug up a piece so heavy that his friend Bruce Hearn thought it was lead. Under the mud was gold, with a jewel in the middle."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Bruce Hearn, Nick Newman and Steve Kendall"
+  ],
+  [
+   "WHERE",
+   "A field in Hampshire, England"
+  ],
+  [
+   "FOUND",
+   "January (reported December 2026)"
+  ],
+  [
+   "THE FIND",
+   "A gold pomander, about 500 years old"
+  ],
+  [
+   "SIZE",
+   "About as big as a ping-pong ball"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "PERFUME",
+   "head": "WHAT IS A POMANDER?",
+   "body": "Wealthy people in the 1400s and 1500s wore these little cases on a chain, filled with sweet-smelling herbs."
+  },
+  {
+   "big": "4",
+   "head": "OTHERS ON RECORD",
+   "body": "Reports say only four other partial pomanders have been recorded, all silver gilt, none of solid gold."
+  },
+  {
+   "big": "REPORTED",
+   "head": "OFF TO THE EXPERTS",
+   "body": "The finders reported it, and it went to the British Museum for study. It may be worth tens of thousands."
+  }
+ ],
+ "question": "Would you dig up a heavy lump of mud?",
+ "sources": [
+  "https://www.foxnews.com/travel/treasure-hunters-strike-gold-henry-viii-hunting-grounds-rare-500-year-old-find",
+  "https://www.inkl.com/news/three-detectorists-unearth-500-year-old-gold-pomander-worth-over-50-000-in-england"
+ ],
+ "notes": "Reported Dec 2026 (BNPS via Fox News, Times of India). Finders went public themselves (named, quoted). No free photo of the find – a similar 16th-century pomander (Cooper Hewitt, public domain), credited as such.",
+ "music": "own-07-rock.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

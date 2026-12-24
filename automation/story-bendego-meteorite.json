@@ -1,0 +1,83 @@
+{
+ "slug": "bendego-meteorite",
+ "name": "The Bendegó meteorite",
+ "short": "Bendegó",
+ "city": "Monte Santo, Bahia",
+ "country": "Brazil",
+ "flag_file": "Flag_of_Brazil.svg",
+ "cover": {
+  "file": "Meteorito bendegó.JPG",
+  "credit": "Photo (cropped, darkened): Paulomedford / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A large dark iron meteorite resting on two inscribed white marble pedestals in a museum"
+ },
+ "hook": [
+  "A BOY HERDING",
+  "CATTLE FOUND A",
+  "ROCK FROM SPACE:",
+  "*OVER 5 TONNES"
+ ],
+ "story": {
+  "head": "A strange rock in the hills",
+  "body": "In 1784 a boy herding cattle near today's Monte Santo, in the state of Bahia, came across a huge dark rock. It was an iron meteorite."
+ },
+ "profile": [
+  [
+   "WHO",
+   "A boy herding cattle"
+  ],
+  [
+   "WHERE",
+   "Near Monte Santo, Bahia, Brazil"
+  ],
+  [
+   "WHEN",
+   "1784"
+  ],
+  [
+   "THE FIND",
+   "An iron meteorite over 2 m long"
+  ],
+  [
+   "WEIGHT",
+   "About 5.36 tonnes"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1785",
+   "head": "THE CART GAVE WAY",
+   "body": "Oxen tried to pull it to Salvador, but the cart failed. The rock ended up in a dry stream bed for about a century."
+  },
+  {
+   "big": "126 DAYS",
+   "head": "TO THE RAILWAY",
+   "body": "In 1887–88 Emperor Pedro II had it moved. Oxen hauled it more than 110 km to a railway, then it went on by train and ship to Rio."
+  },
+  {
+   "big": "2018",
+   "head": "IT SURVIVED THE FIRE",
+   "body": "When fire destroyed much of Brazil's National Museum in 2018, the meteorite came through almost unscathed."
+  }
+ ],
+ "question": "Have you ever seen a meteorite?",
+ "sources": [
+  "https://www.space.com/41710-bendego-meteorite-survives-brazil-museum-fire.html",
+  "https://revistapesquisa.fapesp.br/en/memories-indelible-by-fire-2/",
+  "https://dailygalaxy.com/2026/12/boy-discovered-5-ton-meteorite-1784-brazil/",
+  "https://en.wikipedia.org/wiki/Bendeg%C3%B3_meteorite"
+ ],
+ "notes": "Boy's name differs between sources (Domingos / Joaquim da Motta Botelho) – not named. Weight 5.36 t (space.com says 5,260 kg) – 'about'. Fire mentioned only for the object, no casualties. 1887 photo not used (Wikimedia download blocked, 429).",
+ "music": "own-04-lofi.mp3",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}
