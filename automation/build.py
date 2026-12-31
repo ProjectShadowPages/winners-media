@@ -29,6 +29,13 @@ def commons(fname, width=1600):
         if r.returncode == 0 and os.path.getsize(out) > 1000: return out
     raise SystemExit("download failed: " + fname)
 
+def open_photo(spec):
+    """Open a Commons photo; optional "crop": [left, top, right, bottom] as fractions of the image."""
+    im = Image.open(commons(spec["file"])).convert("RGB")
+    if spec.get("crop"):
+        l, t, r, b = spec["crop"]; im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
+    return im
+
 def fit_font(t, size, maxw, w="Medium"):
     """Largest font <= size (min 16) whose text fits maxw."""
     d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
@@ -120,7 +127,7 @@ class Club:
         self.logo = Image.open(os.path.join(BASE, "logo.png")).convert("RGB")
         self.crest = Image.open(commons(self.c["logo"]["file"], 600)).convert("RGBA") if self.c.get("logo") else None
         cv = self.c["cover"]
-        self.cover = render_map(cv["map"], 1080, 1920, credit=False) if cv.get("map") else Image.open(commons(cv["file"])).convert("RGB")
+        self.cover = render_map(cv["map"], 1080, 1920, credit=False) if cv.get("map") else open_photo(cv)
         self.layout = layout or "A"
 
     def flag_img(self, h):
@@ -186,7 +193,7 @@ class Club:
         if fct.get("map"):
             return self.slide_map(W, H, fct, short)
         if fct.get("photo"):
-            im = Image.open(commons(fct["photo"]["file"])).convert("RGB")
+            im = open_photo(fct["photo"])
             im = ImageEnhance.Brightness(cover_crop(im, W, H)).enhance(0.38)
         else:  # no own photo: blurred, very dark cover photo as background
             im = cover_crop(self.cover, W, H).filter(ImageFilter.GaussianBlur(18))

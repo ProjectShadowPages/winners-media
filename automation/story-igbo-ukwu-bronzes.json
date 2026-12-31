@@ -1,0 +1,117 @@
+{
+ "slug": "igbo-ukwu-bronzes",
+ "name": "The Igbo-Ukwu bronzes",
+ "short": "Igbo-Ukwu",
+ "city": "Igbo-Ukwu, Anambra",
+ "country": "Nigeria",
+ "flag_file": "Flag_of_Nigeria.svg",
+ "cover": {
+  "file": "9th century bronze ceremonial pot, Igbo-Ukwu, Nigeria.JPG",
+  "credit": "Photo (cropped, darkened): Ochiwar / Wikimedia Commons, CC BY-SA 3.0",
+  "alt": "A dark green bronze pot with a lid, a loop handle and rows of raised dots, standing on a white base"
+ },
+ "hook": [
+  "A FARMER DUG",
+  "ON HIS LAND",
+  "AND HIT",
+  "*ANCIENT BRONZES"
+ ],
+ "story": {
+  "head": "Bowls for the goats",
+  "body": "In 1938 Isaiah Anozie was digging on his land in Igbo-Ukwu, south-east Nigeria, when he found bronze objects. Not knowing what they were, he gave some away and used some to water his goats."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Isaiah Anozie, a farmer"
+  ],
+  [
+   "WHERE",
+   "Igbo-Ukwu, south-east Nigeria"
+  ],
+  [
+   "WHEN",
+   "1938"
+  ],
+  [
+   "THE FIND",
+   "Bronze vessels and ornaments"
+  ],
+  [
+   "AGE",
+   "Around 1,000 years (dates debated)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "700+",
+   "head": "THEN CAME THE DIG",
+   "body": "From 1959 archaeologist Thurstan Shaw dug there. The site gave more than 700 copper, bronze and iron objects and over 100,000 beads."
+  },
+  {
+   "big": "ROPE",
+   "head": "METAL THAT LOOKS LIKE ROPE",
+   "body": "One famous pot sits in a net of knotted rope, all cast in bronze, a masterpiece of lost-wax casting."
+  },
+  {
+   "big": "",
+   "head": "NIGERIA'S TREASURE",
+   "body": "Many of the bronzes are now in the National Museum in Lagos. Their exact age is still debated.",
+   "map": {
+    "bbox": [
+     2.5,
+     4.0,
+     10.5,
+     10.0
+    ],
+    "points": [
+     {
+      "name": "Igbo-Ukwu",
+      "lat": 6.02,
+      "lon": 7.02,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Lagos",
+      "lat": 6.52,
+      "lon": 3.38,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "south-east Nigeria"
+   }
+  }
+ ],
+ "question": "Would you have used them as goat bowls?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Archaeology_of_Igbo-Ukwu",
+  "https://smarthistory.org/?p=62761",
+  "https://www.metmuseum.org/essays/igbo-ukwu-ca-9th-century"
+ ],
+ "notes": "Historical finder (1938) named in standard sources. Dating disputed: 9th century (Shaw) vs 10th\u201313th century (2022 study) \u2192 'around 1,000 years (dates debated)'. Wikipedia: 'digging in his compound'; Smarthistory: 'digging a cistern' \u2192 'digging on his land'.",
+ "music": "own-07-rock.mp3",
+ "colours": [
+  [
+   0,
+   135,
+   81
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   0,
+   135,
+   81
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

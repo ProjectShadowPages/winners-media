@@ -1,0 +1,97 @@
+{
+ "slug": "altamira-cave",
+ "name": "The Cave of Altamira",
+ "short": "Altamira",
+ "city": "Santillana del Mar, Cantabria",
+ "country": "Spain",
+ "flag_file": "Flag_of_Spain.svg",
+ "cover": {
+  "file": "Cueva de Altamira (Santillana del Mar-Cantabria) - Bisonte.jpg",
+  "credit": "Photo (cropped, darkened): JnCrlsMG / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A painting of a red and black bison on a cracked, cream-coloured rock surface"
+ },
+ "hook": [
+  "AN 8-YEAR-OLD",
+  "LOOKED UP",
+  "AND SAW",
+  "*PAINTED BISON"
+ ],
+ "story": {
+  "head": "\"Look, Papa, oxen!\"",
+  "body": "In 1879 Marcelino Sanz de Sautuola was digging in a cave on his land in Cantabria. His daughter Mar\u00eda, 8, went into a side chamber, looked up and saw a ceiling covered with painted animals."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Mar\u00eda Sanz de Sautuola, aged 8"
+  ],
+  [
+   "WHERE",
+   "Altamira, Cantabria, northern Spain"
+  ],
+  [
+   "WHEN",
+   "1879"
+  ],
+  [
+   "THE FIND",
+   "A ceiling of Ice Age paintings"
+  ],
+  [
+   "AGE",
+   "Painted over about 20,000 years"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1868",
+   "head": "A HUNTER CAME FIRST",
+   "body": "A local hunter, Modesto Cubillas, had found the cave in 1868. Nobody noticed the paintings until Mar\u00eda looked up."
+  },
+  {
+   "big": "FAKE?",
+   "head": "NOBODY BELIEVED THEM",
+   "body": "Experts said the paintings were too good to be prehistoric. Only in 1902 did a leading sceptic, \u00c9mile Cartailhac, admit he was wrong."
+  },
+  {
+   "big": "1985",
+   "head": "PROTECTED TODAY",
+   "body": "To protect it, only a handful of visitors a week may enter the cave; everyone else can see a full-size replica.",
+   "photo": {
+    "file": "Techo de Altamira (replica)-Museo Arqueol\u00f3gico Nacional.jpg",
+    "credit": "Replica: Jos\u00e9-Manuel Benito / Wikimedia Commons, public domain"
+   }
+  }
+ ],
+ "question": "Would you have looked up?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Marcelino_Sanz_de_Sautuola",
+  "https://bradshawfoundation.com/spain/altamira/index.php",
+  "https://www.worldhistory.org/Altamira/",
+  "https://www.lindahall.org/about/news/scientist-of-the-day/marcelino-sanz-de-sautuola/"
+ ],
+ "notes": "Historical (1879). Mar\u00eda's words quoted in several versions ('Look, Papa, oxen!' / 'painted bulls'). Art spans c. 35,600\u201315,200 cal BP (Bradshaw) \u2192 'over about 20,000 years'.",
+ "music": "own-01-warm.mp3",
+ "colours": [
+  [
+   170,
+   21,
+   27
+  ],
+  [
+   241,
+   191,
+   0
+  ],
+  [
+   170,
+   21,
+   27
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

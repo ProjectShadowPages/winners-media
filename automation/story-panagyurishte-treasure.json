@@ -1,0 +1,134 @@
+{
+ "slug": "panagyurishte-treasure",
+ "name": "The Panagyurishte Treasure",
+ "short": "Panagyurishte",
+ "city": "Panagyurishte",
+ "country": "Bulgaria",
+ "flag_file": "Flag_of_Bulgaria.svg",
+ "cover": {
+  "file": "Panagyurishte Treasure, Amphora-Rhyton.jpg",
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.93
+  ],
+  "credit": "Photo (cropped, darkened): \u041d\u0438\u043a\u043e\u043b\u0430\u0439 \u0413\u0435\u043d\u043e\u0432 / Wikimedia Commons, CC BY 3.0",
+  "alt": "A gold vessel shaped like an amphora, with two handles in the form of climbing figures and a body decorated with figures in relief"
+ },
+ "hook": [
+  "3 BROTHERS",
+  "AT A TILE",
+  "FACTORY DUG UP",
+  "*6 KG OF GOLD"
+ ],
+ "story": {
+  "head": "Gold by accident",
+  "body": "On 8 December 1949, the brothers Pavel, Petko and Mihail Deikov were digging at the Merul tile factory in Panagyurishte, Bulgaria. By chance they struck a set of shining gold vessels."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Pavel, Petko and Mihail Deikov"
+  ],
+  [
+   "WHERE",
+   "Merul tile factory, Panagyurishte"
+  ],
+  [
+   "WHEN",
+   "8 December 1949"
+  ],
+  [
+   "THE FIND",
+   "9 gold vessels"
+  ],
+  [
+   "WEIGHT",
+   "About 6.2 kg of gold"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "9",
+   "head": "NINE VESSELS",
+   "body": "A dish, an amphora-shaped jug and seven rhyta: drinking vessels shaped like animals or the heads of women.",
+   "photo": {
+    "file": "Panagyurishte gold.jpg",
+    "credit": "Photo: sitomon (Flickr) / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "2,300",
+   "head": "YEARS OLD",
+   "body": "The set dates from around 300 BC. It may have belonged to a Thracian king, possibly Seuthes III, though this is uncertain."
+  },
+  {
+   "big": "",
+   "head": "BULGARIA'S GOLDEN STAR",
+   "body": "It is one of Bulgaria's best-known treasures, shown in Plovdiv, Sofia and Panagyurishte itself.",
+   "map": {
+    "bbox": [
+     22.0,
+     41.2,
+     28.8,
+     44.3
+    ],
+    "points": [
+     {
+      "name": "Panagyurishte",
+      "lat": 42.5,
+      "lon": 24.18,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Sofia",
+      "lat": 42.7,
+      "lon": 23.32,
+      "dx": -120,
+      "dy": -40
+     },
+     {
+      "name": "Plovdiv",
+      "lat": 42.15,
+      "lon": 24.75,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "central Bulgaria"
+   }
+  }
+ ],
+ "question": "Would you keep digging if your shovel hit gold?",
+ "sources": [
+  "https://www.bta.bg/en/news/1023465-december-8-1949-panagyurishte-gold-treasure-is-discovered",
+  "https://en.wikipedia.org/wiki/Panagyurishte_Treasure",
+  "https://artsandculture.google.com/story/uAXxyByBrWVl1g"
+ ],
+ "notes": "Historical finders (1949) named by BTA and Wikipedia. Carat differs (BTA 23, Wikipedia 24) \u2192 not stated. Rhyta heads: verify in check.",
+ "music": "own-08-hardrock.mp3",
+ "colours": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   0,
+   150,
+   110
+  ],
+  [
+   214,
+   38,
+   18
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

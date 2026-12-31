@@ -1,0 +1,92 @@
+{
+ "slug": "american-dream-diamond",
+ "name": "The American Dream diamond",
+ "short": "American Dream",
+ "city": "Murfreesboro, Arkansas",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "cover": {
+  "file": "Diamonds State Park entrance sign.jpg",
+  "credit": "Photo (cropped, darkened): Coeuriosit\u00e9 / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A painted sign reading Crater of Diamonds State Park among bare winter trees, with low sun shining through"
+ },
+ "hook": [
+  "HE WALKED AWAY,",
+  "LOOKED BACK",
+  "AND SAW IT GLOW:",
+  "*6.03 CARATS"
+ ],
+ "story": {
+  "head": "Glowing in the gravel",
+  "body": "On 25 January 2026, Jack Pearadin was washing gravel at Crater of Diamonds State Park during a TikTok livestream. A few steps away, he turned back and saw a stone glowing in the pile."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Jack Pearadin, a Navy reservist"
+  ],
+  [
+   "WHERE",
+   "Crater of Diamonds State Park, Arkansas"
+  ],
+  [
+   "FOUND",
+   "25 January 2026"
+  ],
+  [
+   "THE FIND",
+   "A golden-yellow diamond"
+  ],
+  [
+   "SIZE",
+   "6.03 carats, almost square"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2013",
+   "head": "A LONG WAIT",
+   "body": "He has searched the park since 2013 and even moved to nearby Murfreesboro for his hobby."
+  },
+  {
+   "big": "ICE",
+   "head": "A FROZEN PILE",
+   "body": "A friend had collected the gravel in late December. A winter storm then coated the area in ice, making it hard to sift."
+  },
+  {
+   "big": "KEEP IT",
+   "head": "FINDERS, KEEPERS",
+   "body": "Visitors to the park may keep what they find. By October 2026 it was still the largest diamond found there that year."
+  }
+ ],
+ "question": "Would you have turned back for one more look?",
+ "sources": [
+  "https://www.ksl.com/article/51631480/arkansas-gem-hunter-finds-a-diamond-he-claims-could-be-worth-1m",
+  "https://www.foxnews.com/travel/man-hunting-gems-state-park-spots-something-glowing-gravel-shaking",
+  "https://www.ktvu.com/news/man-finds-6-carat-diamond-famed-arkansas-state-park-we-got-big-one"
+ ],
+ "notes": "Recent (found 25.01.2026, AP report 02.10.2026). Finder went public (livestream, AP interview). Value claims ($1M by finder, ~$250,000 by appraiser) left out. No photo of the finder or the stone (not free).",
+ "music": "own-04-lofi.mp3",
+ "colours": [
+  [
+   178,
+   34,
+   52
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   60,
+   59,
+   110
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

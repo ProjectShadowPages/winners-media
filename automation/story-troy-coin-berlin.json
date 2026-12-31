@@ -1,0 +1,133 @@
+{
+ "slug": "troy-coin-berlin",
+ "name": "The coin from Troy",
+ "short": "Coin from Troy",
+ "city": "Berlin-Spandau",
+ "country": "Germany",
+ "flag_file": "Flag_of_Germany.svg",
+ "cover": {
+  "file": "Ilion - M\u00fcnzkabinett, Berlin - 5555524.jpg",
+  "crop": [
+   0.0,
+   0.0,
+   0.5,
+   1.0
+  ],
+  "credit": "Similar coin from Ilion (cropped, darkened): R. Saczewski, M\u00fcnzkabinett Berlin / Wikimedia Commons, public domain",
+  "alt": "A worn silver coin showing the head of Athena in a crested helmet, facing left"
+ },
+ "hook": [
+  "A 13-YEAR-OLD",
+  "FOUND A COIN",
+  "IN BERLIN.",
+  "*IT WAS FROM TROY"
+ ],
+ "story": {
+  "head": "Clearly old, but what?",
+  "body": "A 13-year-old schoolboy picked up a tiny bronze coin in a field in Spandau, west Berlin. In November 2025 he showed it to archaeologists at Petri Berlin. At first nobody knew what it was."
+ },
+ "profile": [
+  [
+   "WHO",
+   "A 13-year-old schoolboy (not named)"
+  ],
+  [
+   "WHERE",
+   "A field in Spandau, Berlin"
+  ],
+  [
+   "SHOWN",
+   "November 2025, announced April 2026"
+  ],
+  [
+   "THE FIND",
+   "A Greek bronze coin, about 12 mm"
+  ],
+  [
+   "AGE",
+   "About 2,300 years (c. 281\u2013261 BC)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "",
+   "head": "FROM TROY TO BERLIN",
+   "body": "It was struck in Ilion, the Greek city on the site of Troy, in today's Turkey. How it reached Berlin is a mystery.",
+   "map": {
+    "bbox": [
+     8.0,
+     36.0,
+     32.0,
+     56.0
+    ],
+    "points": [
+     {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Troy",
+      "lat": 39.96,
+      "lon": 26.24,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "about 1,700 km apart"
+   }
+  },
+  {
+   "big": "FIRST",
+   "head": "A FIRST FOR BERLIN",
+   "body": "It is the first ancient Greek find ever made in Berlin. The field is a known archaeological site."
+  },
+  {
+   "big": "ATHENA",
+   "head": "THE GODDESS TWICE",
+   "body": "One side shows Athena in a helmet, the other Athena with a spear and a spindle. In April 2026 it went on show at Petri Berlin.",
+   "photo": {
+    "file": "Ilion - M\u00fcnzkabinett, Berlin - 5555524.jpg",
+    "crop": [
+     0.5,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "credit": "Similar coin from Ilion: R. Saczewski, M\u00fcnzkabinett Berlin / Wikimedia Commons, public domain"
+   }
+  }
+ ],
+ "question": "Would you have picked up a tiny old coin?",
+ "sources": [
+  "https://www.berlin.de/landesdenkmalamt/aktivitaeten/presse/2026/pressemitteilung.1657799.php",
+  "https://www.smithsonianmag.com/smart-news/a-13-year-old-boy-found-this-bronze-coin-in-a-field-it-turned-out-to-be-the-first-ancient-greek-artifact-discovered-in-berlin-180988627/",
+  "https://greekreporter.com/2026/04/16/ancient-greek-coin-troy-discovered-berlin/"
+ ],
+ "notes": "Recent (announced 15.04.2026 by Landesdenkmalamt Berlin). Finder is a minor and not named \u2013 stays unnamed. No free photo of the find itself. Photos: a similar (silver) coin of Ilion with the same Athena motifs, M\u00fcnzkabinett Berlin, public domain; cover = obverse, fact 3 = reverse (crop).",
+ "music": "own-05-upbeat.mp3",
+ "colours": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   221,
+   0,
+   0
+  ],
+  [
+   255,
+   206,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

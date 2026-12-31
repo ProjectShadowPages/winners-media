@@ -1,0 +1,116 @@
+{
+ "slug": "wonoboyo-hoard",
+ "name": "The Wonoboyo hoard",
+ "short": "Wonoboyo gold",
+ "city": "Wonoboyo, Klaten, Central Java",
+ "country": "Indonesia",
+ "flag_file": "Flag_of_Indonesia.svg",
+ "cover": {
+  "file": "Wonoboyo Hoard.jpg",
+  "credit": "Replica, Prambanan Museum (photo cropped, darkened): Gunawan Kartapranata / Wikimedia Commons, CC BY-SA 3.0",
+  "alt": "Replicas of gold bowls, lids and decorated gold plates laid out on grey cloth in a museum display case"
+ },
+ "hook": [
+  "DIGGING A",
+  "RICE FIELD,",
+  "FARMERS HIT",
+  "*15 KG OF GOLD"
+ ],
+ "story": {
+  "head": "A hard object, 2.5 m down",
+  "body": "On 17 October 1990, farmers were digging a rice field in Wonoboyo, Central Java, to fix the irrigation. About 2.5 metres down, a hoe hit something hard: jars full of gold and silver."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Farmers digging a rice field"
+  ],
+  [
+   "WHERE",
+   "Wonoboyo, Klaten, Central Java"
+  ],
+  [
+   "WHEN",
+   "17 October 1990"
+  ],
+  [
+   "THE FIND",
+   "Gold bowls, jewellery and coins"
+  ],
+  [
+   "WEIGHT",
+   "About 15 kg of gold, 2 kg of silver"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "6,000+",
+   "head": "COINS AND MORE",
+   "body": "Besides more than 1,000 objects, the jars held over 6,000 gold and silver coins."
+  },
+  {
+   "big": "RAMAYANA",
+   "head": "A STORY IN GOLD",
+   "body": "The finest piece is a gold bowl decorated with scenes from the Ramayana epic. The hoard dates from around the 9th century.",
+   "photo": {
+    "file": "Wonoboyo Hoard.jpg",
+    "credit": "Replica: Gunawan Kartapranata / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "",
+   "head": "IN THE NATIONAL MUSEUM",
+   "body": "The treasure is kept at the National Museum of Indonesia in Jakarta. A replica is shown near Prambanan.",
+   "map": {
+    "bbox": [
+     105.0,
+     -9.0,
+     113.0,
+     -5.0
+    ],
+    "points": [
+     {
+      "name": "Wonoboyo",
+      "lat": -7.75,
+      "lon": 110.52,
+      "dx": 18,
+      "dy": 10
+     },
+     {
+      "name": "Jakarta",
+      "lat": -6.18,
+      "lon": 106.83,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "Central Java"
+   }
+  }
+ ],
+ "question": "What would you do if your hoe hit gold?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wonoboyo_hoard",
+  "https://cnbcindonesia.com/market/20260926074513-17-771114/petani-ri-temukan-emas-16-kg-di-sawah",
+  "https://ejournal.brin.go.id/berkalaarkeologi/article/view/5299"
+ ],
+ "notes": "Finder names differ (worker Witomoharjo / landowner Cipto Suwarno) \u2192 'farmers', no names. Wikipedia 16.9 kg total (14.9 gold + 2 silver); CNBC 'about 16 kg of gold' \u2192 'about 15 kg of gold'. Photo shows the replica at Prambanan Museum (credited as such).",
+ "music": "own-06-piano.mp3",
+ "colours": [
+  [
+   206,
+   17,
+   38
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}

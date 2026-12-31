@@ -1,0 +1,121 @@
+{
+ "slug": "muisca-raft",
+ "name": "The Muisca golden raft",
+ "short": "Muisca raft",
+ "city": "Pasca, Cundinamarca",
+ "country": "Colombia",
+ "flag_file": "Flag_of_Colombia.svg",
+ "cover": {
+  "file": "Muisca raft - detail - Museo del Oro, Bogot\u00e1.jpg",
+  "credit": "Photo (cropped, darkened): Tisquesusa / Wikimedia Commons, CC BY 4.0",
+  "alt": "A close-up of a small golden raft with a large seated central figure surrounded by smaller figures wearing headdresses"
+ },
+ "hook": [
+  "IN A CAVE",
+  "NEAR BOGOT\u00c1,",
+  "LOCALS FOUND",
+  "*A RAFT OF GOLD"
+ ],
+ "story": {
+  "head": "A cave on a hillside",
+  "body": "In 1969, in a small cave on a hillside near Pasca, south of Bogot\u00e1, local farm people came across ancient gold objects. Among them was a tiny golden raft with a chief on board."
+ },
+ "profile": [
+  [
+   "WHO",
+   "Local people in Pasca (accounts differ)"
+  ],
+  [
+   "WHERE",
+   "A cave near Pasca, south of Bogot\u00e1"
+  ],
+  [
+   "WHEN",
+   "1969"
+  ],
+  [
+   "THE FIND",
+   "A gold raft, 19.5 cm long"
+  ],
+  [
+   "AGE",
+   "About 600 to 700 years"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "19.5 CM",
+   "head": "SMALL BUT FAMOUS",
+   "body": "The raft is only 19.5 cm long. A large seated chief stands out among smaller figures, all cast in one piece of gold alloy.",
+   "photo": {
+    "file": "Muisca Raft Gold Museum BOG 03 2018 8511.jpg",
+    "credit": "Photo: Mariordo (Mario Roberto Dur\u00e1n Ortiz) / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "EL DORADO",
+   "head": "THE GOLDEN ONE",
+   "body": "Many link it to the ceremony behind the El Dorado legend: a new chief covered in gold dust, offering gold on a lake. Some experts doubt this."
+  },
+  {
+   "big": "",
+   "head": "NEVER LEFT COLOMBIA",
+   "body": "It is kept at the Gold Museum in Bogot\u00e1 and has never left Colombia.",
+   "map": {
+    "bbox": [
+     -76.5,
+     2.5,
+     -71.5,
+     6.5
+    ],
+    "points": [
+     {
+      "name": "Pasca",
+      "lat": 4.31,
+      "lon": -74.3,
+      "dx": 18,
+      "dy": -40
+     },
+     {
+      "name": "Bogot\u00e1",
+      "lat": 4.71,
+      "lon": -74.07,
+      "dx": 18,
+      "dy": 10
+     }
+    ],
+    "label": "south of Bogot\u00e1"
+   }
+  }
+ ],
+ "question": "Would you have looked inside the cave?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Muisca_raft",
+  "https://smarthistory.org/?p=45108",
+  "https://colombia.travel/en/blog/muisca-raft-symbol-el-dorado"
+ ],
+ "notes": "Finder: Wikipedia names a peasant woman, Cruz Mar\u00eda Dimat\u00e9 \u2192 slides say 'local people (accounts differ)'. colombia.travel gives a wrong year (1856, Siecha raft) and is used only for 'never left Colombia' (with Smarthistory). Figure count and gold share differ between sources \u2192 not stated. Radiocarbon of mould charcoal 1295\u20131410 AD \u2192 'about 600 to 700 years'.",
+ "music": "own-01-warm.mp3",
+ "colours": [
+  [
+   252,
+   209,
+   22
+  ],
+  [
+   0,
+   56,
+   147
+  ],
+  [
+   206,
+   17,
+   38
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ]
+}
